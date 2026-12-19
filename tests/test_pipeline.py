@@ -17,7 +17,7 @@ from core.engine import encode, read, scan, transform, verify
         ("987-654-3210", "Mobile", "XXX-XXX-3210"),
         ("Person+dev@mail.example.org", "Email", "PXXXXXXXXX@mail.example.org"),
         ("a@x.net", "Email", "X@x.net"),
-        ("ABCDE1234F", "PAN", "XXXXX1234X"),
+        ("QWERT1234Z", "PAN", "XXXXX1234X"),
         ("2345 6789 1234", "Aadhaar-style", "XXXX XXXX 1234"),
         ("3421-6789-0123", "Aadhaar-style", "XXXX-XXXX-0123"),
         ("342167890123", "Aadhaar-style", "XXXXXXXX0123"),
